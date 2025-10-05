@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://siniktala.lan.go.id/
+
+# Sitemaps
+Sitemap: https://siniktala.lan.go.id/sitemap.xml

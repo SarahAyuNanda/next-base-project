@@ -1,0 +1,222 @@
+@import "tailwindcss";
+@import "tailwindcss-animated";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-poppins: var(--font-poppins);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-primary-accent: var(--brand-primary-accent);
+  --color-brand-primary-dark: var(--brand-primary-dark);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-secondary-accent: var(--brand-secondary-accent);
+  --color-brand-secondary-dark: var(--brand-secondary-dark);
+  --color-facebook: var(--facebook);
+  --color-facebook-accent: var(--facebook-accent);
+  --color-instagram: var(--instagram);
+  --color-instagram-accent: var(--instagram-accent);
+  --color-twitter: var(--twitter);
+  --color-twitter-accent: var(--twitter-accent);
+  --color-youtube: var(--youtube);
+  --color-youtube-accent: var(--youtube-accent);
+  --color-whatsapp: var(--whatsapp);
+  --color-whatsapp-accent: var(--whatsapp-accent);
+  --color-brand-text: var(--brand-text);
+}
+
+:root {
+  --radius: 0.625rem;
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  --brand-primary: oklch(59.01% 0.130 249.95);
+  --brand-primary-accent: oklch(51.45% 0.118 250.92);
+  --brand-primary-dark: oklch(41.18% 0.091 250.58);
+  --brand-secondary: oklch(82.34% 0.163 87.37);
+  --brand-secondary-accent: oklch(74.90% 0.148 86.86);
+  --brand-secondary-dark: oklch(63.37% 0.125 86.66);
+  --facebook: oklch(58.91% 0.203 257.86);
+  --facebook-accent: oklch(55.02% 0.202 258.61);
+  --instagram: oklch(61.95% 0.200 14.61);
+  --instagram-accent: oklch(55.50% 0.211 14.34);
+  --twitter: oklch(68.18% 0.158 243.35);
+  --twitter-accent: oklch(59.60% 0.147 245.11);
+  --youtube: oklch(62.80% 0.258 29.23);
+  --youtube-accent: oklch(53.08% 0.218 29.23);
+  --whatsapp: oklch(76.10% 0.201 149.74);
+  --whatsapp-accent: oklch(64.16% 0.172 149.45);
+  --brand-text: oklch(25.62% 0.000 0);
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+  --brand-primary: oklch(59.01% 0.130 249.95);
+  --brand-primary-accent: oklch(51.45% 0.118 250.92);
+  --brand-primary-dark: oklch(41.18% 0.091 250.58);
+  --brand-secondary: oklch(82.34% 0.163 87.37);
+  --brand-secondary-accent: oklch(74.90% 0.148 86.86);
+  --brand-secondary-dark: oklch(63.37% 0.125 86.66);
+  --facebook: oklch(58.91% 0.203 257.86);
+  --facebook-accent: oklch(55.02% 0.202 258.61);
+  --instagram: oklch(61.95% 0.200 14.61);
+  --instagram-accent: oklch(55.50% 0.211 14.34);
+  --twitter: oklch(68.18% 0.158 243.35);
+  --twitter-accent: oklch(59.60% 0.147 245.11);
+  --youtube: oklch(62.80% 0.258 29.23);
+  --youtube-accent: oklch(53.08% 0.218 29.23);
+  --whatsapp: oklch(76.10% 0.201 149.74);
+  --whatsapp-accent: oklch(64.16% 0.172 149.45);
+  --brand-text: oklch(97.61% 0.000 0);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  @media (min-width: 40rem) { 
+    /* 640px */
+    .container { @apply max-w-lg; }
+  }
+  @media (min-width: 48rem) {
+    /* 768px */
+    .container { @apply max-w-xl; }
+  }
+  @media (min-width: 64rem) {
+    /* 1024px */
+    .container { @apply max-w-6xl; }
+  }
+  @media (min-width: 80rem) {
+    /* 1280px */
+    .container { @apply max-w-7xl; }
+  }
+}
+
+.sidebar {
+  @apply xl:w-[300px] w-4/5 bg-white;
+}
+
+.input-search, .text-input {
+  @apply !bg-white !text-brand-text focus:!border-brand-secondary focus-visible:!border-brand-secondary focus-visible:!ring-brand-secondary/50 focus-visible:!ring-[3px] !rounded;
+}
+
+.input-search::selection, .text-input::selection {
+  @apply !bg-brand-secondary-accent !text-white;
+}
+
+.select-input {
+  @apply data-[placeholder]:!text-muted-foreground !bg-white !text-brand-text focus:!border-brand-secondary focus:!ring-brand-secondary/50 focus:!ring-[3px] focus-visible:!ring-brand-secondary/50 focus-visible:!ring-[3px] !rounded !min-w-0 !w-full;
+}
+
+.secondary-button-icon {
+  @apply !bg-brand-secondary hover:!bg-brand-secondary-accent !flex !cursor-pointer !items-center !justify-center !gap-2 !rounded-full !text-white;
+}
+
+.secondary-link {
+  @apply !bg-brand-secondary hover:!bg-brand-secondary-accent !flex !w-max !cursor-pointer !items-center !justify-center !gap-2 !rounded !text-white !px-3 !py-2;
+}
+
+.secondary-badge-outline {
+  @apply !bg-brand-secondary/10 !text-brand-secondary !border-brand-secondary/20 !inline-flex !items-center !gap-2 !rounded-full !border !px-3 !py-1 !text-sm !font-medium;
+}
